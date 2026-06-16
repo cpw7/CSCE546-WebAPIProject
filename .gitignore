@@ -1,8 +1,6 @@
 .gradle/
 build/
-.idea/
 local.properties
+.idea/
 *.iml
-*/build/
-captures/
-.cxx/
+.DS_Store

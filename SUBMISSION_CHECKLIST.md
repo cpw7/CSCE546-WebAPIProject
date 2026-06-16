@@ -1,6 +1,11 @@
-# Submission Checklist
+# Blackboard Submission Checklist
 
-- [ ] Push code to GitHub.
-- [ ] Submit GitHub repo link in Blackboard.
-- [ ] Submit demo PDF or video link.
-- [ ] Include all documentation in each Blackboard attempt.
+- GitHub repo link submitted.
+- Demo video or PDF submitted.
+- README included in GitHub repo.
+- Project opens in Android Studio.
+- App calls live web APIs.
+- Retrofit and Moshi included.
+- Repository pattern included.
+- API URLs centralized in ApiConfig.
+- Multiple APIs used, not only one.
